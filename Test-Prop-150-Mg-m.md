@@ -1,0 +1,17 @@
+==================================
+
+VISIT OUR ONLINE STORE [https://t.co/SrOdpp7iyk](https://t.co/SrOdpp7iyk)
+
+==================================
+
+
+
+Also after getting prop for the first time trying to cut down on water retention I am wondering whetehr or not there are any other benefits, The inj hurt your get more test with the shorter ester yet it always comes in 100 or 150 per ml, really what Im asking is why bother with 150mg per ml when you can have 300 with enth or cyp and fewer inj more test for money etc
+Testosterone Propionate 100mg/ml @ 100ml cooking recipe: 10 gram Testosterone Propionate powder (7.5ml) 2ml BA (2%) 20ml BB (20%) 70.5ml Oil Testosterone Propionate 150mg/ml @ 100ml cooking recipe: 15 gram Testosterone Propionate powder (11.25mL) 2mL BA (2%) 30mL BB (30%) 56.75mL Oil Testosterone Propionate 200mg/ml @ 100ml cooking recipe: 20 gram Testosterone Propionate powder (15mL)…
+comes in 100 or 150 per ml, really what Im asking is why bother with 150mg per ml when you can have 300 with enth or cyp and fewer inj more test for money etc Testosterone Propionate 150mg/ml @ 100ml cooking recipe: 15 gram Testosterone Propionate powder (11.25mL) 2mL BA (2%) 30mL BB (30%)
+A friend of mine gave me half a dozen bottles of test. proprionate last week, so I decided to switch over from Sustanon 250 to the proprionate for a month. After my first injection (150 ml = 150 mg test testosterone propionate. + 100 mg of Deca-Durabolin - nandrolone decanoate - ) yesterday I felt a little lightheaded and tired.almost dizzy.and had a dismal workout (no energy). [additional resources](https://blog.libero.it/wp/leifbobr/wp-content/uploads/sites/72857/2021/10/Buy-Testosterone-Drug-Steroid-Shop.pdf)
+Test. Prop. 200mg/ml, No Pain!! I got some Test testosterone propionate made with EO, and it is so smooth. I never used testosterone propionate, but watched a few of my friends that did, and you could tell it hurt em. Sometimes only @ 100mg/ml and sometimes 50mg/ml. Now I need some Trenbolone A with EO, because this potent ass homemade shit is.
+Tren ace 250mg/ml Test prop 200mg/ml 2% BA 30% BB NOT WERE USABLE!!!!!-----400mg Test E 600mg EQ 400mg Deca 400mg Tren E 1,5% BA 20% BB ok also. A sponsor on another forum I am part of offers a 600 mg/ml blend 300mg test deca, 200mg enanthate, 100mg iso. He says it's painless and I believe him he's been around a long time and has a very good.
+10-week Test Prop/Tren/Winstrol Cycle. This advanced cutting cycle would consist of Test Prop, Tren and oil-based Winstrol (Winstrol Depot). You'll need a 3x10ml (100mg/ml) bottles of Test Propionate, 3x10ml (100mg/ml) bottles of Tren, 6x10ml (50mg/ml) bottles of Winstrol Depot, 30x50mg Clomid tabs and 70×0.5mg Arimidex tabs.
+Hi guys Just maybe change of mind I already got super test 400 which mixed of test acetate 20 mg and prop 75 mg and pp 75 mg and decanote 10mg and test e 125 mg in 1 ml is 400 mg .. Now I was thinking if it good idea to change it to either test prop 150 mg or test blend 150 which has 30 mg test acetate and 60 mg prop and 60 test pp ?
+is test prop 300mg/ ml with ethyl oleate doable with out a tone of pain. currently using 100 mg ml with no Bb just ba 8% and shit hurts but usable I'd like a more concentrated version but don't want to feal debilitated [home page](https://blog.libero.it/wp/mirinyalinkevicha/wp-content/uploads/sites/72879/2021/10/Undecanoate-Is-Anabolic-Top-Darknet-Market-Sites.pdf)
